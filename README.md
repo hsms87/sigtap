@@ -11,4 +11,4 @@ Espelho automático do FTP do DATASUS.
 | `TabelaUnificada_202610_v2610151110.zip` | 10/2026 | 2.1M | [Baixar](https://github.com/hsms87/sigtap/raw/main/tabelas/TabelaUnificada_202610_v2610151110.zip) |
 | `TabelaUnificada_202610_v2610141831.zip` | 10/2026 | 2.1M | [Baixar](https://github.com/hsms87/sigtap/raw/main/tabelas/TabelaUnificada_202610_v2610141831.zip) |
 
-Última verificação: 15/12/2026 01:09
+Última verificação: 16/12/2026 00:17
